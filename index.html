@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portofolio chef rino</title>
+  </head>
+
+  <body>
+    <header>
+      <h1>Portofolio Chef</h1>
+      <nav>
+        <ul type="none">
+          <li><a href="#">Home</a></li>
+          <li><a href="#resep">Bahan bahan</a></li>
+          <li><a href="#langkah">Langkah memasak</a></li>
+          <li><a href="#rating">Beri rating</a></li>
+          <li><a href="#kontak">Kontak</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section id="profil">
+      <h2>Valerino Fawwaz Nanda Feriawan</h2>
+      <img
+        src="foto.jpeg"
+        alt="Foto Chef Valerino"
+        width="250"
+        height="250"
+      />
+      <p>
+        Halo! Saya <b>Valerino Fawwaz Nanda Feriawan</b>, seorang
+        chef profesional yang berpengalaman lebih dari 2 hari dalam
+        dunia kuliner. Spesialisasi saya adalah <b>masakan rumahan Indonesia</b>
+       yang lezat serta mudah dibuat.
+      </p>
+      <p>
+        Saya juga mengajar di beberapa workshop kuliner dan menyediakan layanan
+        katering untuk acara pribadi maupun perusahaan.
+      </p>
+    </section>
+      
+    
+<section id="resep">
+    <div class="resep">
+      <h2>Resep Andalan</h2>
+      <ul>
+        <li>2 butir telur ayam</li>
+        <li>1/2 sdt garam</li>
+        <li>1/4 sdt merica bubuk</li>
+        <li>Minyak goreng secukupnya</li>
+        <li>Tusuk sate secukupnya</li>
+      </ul>
+    </div>
+    </section>
+
+    <section id="langkah">
+    <div class="langkah">
+    <h2>Langkah-langkah Memasak</h2>
+      <ol>
+        <li>Kocok telur bersama garam dan merica hingga rata.</li>
+        <li>Panaskan minyak dalam wajan kecil dengan api sedang.</li>
+        <li>Tuang sedikit adonan telur, lalu gulung menggunakan tusuk sate.</li>
+        <li>Ulangi hingga semua adonan habis.</li>
+        <li>Angkat, tiriskan, dan makan.</li>
+      </ol>
+      
+    <div class="lagu">
+      <p><strong>Musik Latar Saat Memasak</strong></p>
+     <audio controls autoplay src="musik-masak.mp3"></audio>
+         </div>
+
+    <div class="vidio">
+      <video controls width="400" height="240" src="vidio-masak.mp4"></video>
+    </div>
+    </div>
+</select>
+
+<section id="rating">
+      <div class="rating">
+          <h3>Kasih Rating Resep Ini :</h3>
+          <form>
+            <table border="1">
+              <tr>
+                <td><label>Rating</label></td>
+                <td>
+                  <input type="radio" name="rating" value="1" /> Baik<br />
+                  <input type="radio" name="rating" value="2" /> Pas<br />
+                  <input type="radio" name="rating" value="3" /> Mantap<br />
+                  <input type="radio" name="rating" value="4" /> Kurang<br />
+                  <input type="radio" name="rating" value="5" /> Cukup<br />
+                </td>
+              </tr>
+            </table>
+            <br />
+            <input type="submit" name="submit" value="Kirim Rating" />
+            <input type="reset" name="reset" value="Hapus" />
+          </form>
+        </div>
+      </div>
+    </div>
+
+    </section>
+
+    <section id="kontak">
+      <h3>Kontak Saya</h3>
+      <form>
+        <table border="1">
+          <tr>
+            <td>
+              <label for="nama">Nama</label>
+            </td>
+            <td>
+              <input type="text" id="nama" name="nama" required />
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <label for="email">Email</label>
+            </td>
+            <td>
+              <input type="email" id="email" name="email" required />
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <label for="pesan">Pesan</label>
+            </td>
+            <td>
+              <input type="pesan" id="pesan" required />
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <label for="kategori">Kategori Pesan</label>
+            </td>
+            <td>
+              <select name="kategori" id="kategori">
+                <option value="katering">Katering</option>
+                <option value="resep">Tanya Resep</option>
+                <option value="kerjasama">Kerja Sama</option>
+              </select>
+            </td>
+          </tr>
+        </table>
+        <br />
+        <input type="submit" value="Kirim" />
+        <input type="reset" value="Reset" />
+      </form>
+    </section>
+
+    <footer>
+      <p>
+        &copy; 2025 Valerino Fawwaz Nanda Feriawan. Semua hak cipta dilindungi.
+      </p>
+      <p>
+        Ikuti saya di: Instagram @vlrnfnf_ 
+      </p>
+    </footer>
+  </body>
+</html>
